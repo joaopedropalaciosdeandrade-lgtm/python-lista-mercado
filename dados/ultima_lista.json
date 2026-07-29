@@ -1,0 +1,19 @@
+{
+    "carboidratos": [
+        "Pão",
+        "Mandioquinha",
+        "Batata"
+    ],
+    "proteinas": [
+        "Fígado",
+        "Atum"
+    ],
+    "frutas": [
+        "Maçã",
+        "Morango"
+    ],
+    "graos": [
+        "grão de bico",
+        "feijão"
+    ]
+}
